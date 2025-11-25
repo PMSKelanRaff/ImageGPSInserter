@@ -1,0 +1,16 @@
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\bin\Debug\net8.0-windows\ImageGPSInserter.exe
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\bin\Debug\net8.0-windows\ImageGPSInserter.deps.json
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\bin\Debug\net8.0-windows\ImageGPSInserter.runtimeconfig.json
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\bin\Debug\net8.0-windows\ImageGPSInserter.dll
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\bin\Debug\net8.0-windows\ImageGPSInserter.pdb
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.ImageGPSInserter.resources
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.csproj.GenerateResource.cache
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.AssemblyInfoInputs.cache
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.AssemblyInfo.cs
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.csproj.CoreCompileInputs.cache
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.dll
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\refint\ImageGPSInserter.dll
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.pdb
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ImageGPSInserter.genruntimeconfig.cache
+C:\Users\KelanRafferty\source\repos\ImageGPSInserter\ImageGPSInserter\obj\Debug\net8.0-windows\ref\ImageGPSInserter.dll
